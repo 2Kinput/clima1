@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Clima
+
+Este é um projeto Next.js para mostrar previsões do tempo.
 
 ## Getting Started
 
-First, run the development server:
+1. Instale dependências:
+   ```powershell
+   cd d:\ProjetosReact\clima
+   npm install
+   ```
+2. Rode em desenvolvimento:
+   ```powershell
+   npm run dev
+   ```
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Abra `http://localhost:3000`.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deploy no GitHub Pages (export estático)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Este projeto foi preparado para export estático com `next export`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Instale `gh-pages` como devDependency:
+   ```powershell
+   npm install --save-dev gh-pages
+   ```
 
-## Learn More
+2. Rode o deploy (script já adicionado):
+   ```powershell
+   npm run deploy
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+O script executa: `npm run build && npm run export && gh-pages -d out`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Observações:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `next export` gera site estático. Recursos SSR/ISR do Next não funcionarão no site exportado.
+- Se preferir suporte total do Next, use Vercel ou Netlify.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Se quiser, posso adicionar um workflow do GitHub Actions para automatizar o deploy.
