@@ -1,40 +1,22 @@
-# Clima
+# Previsão do Tempo
 
-Este é um projeto Next.js para mostrar previsões do tempo.
+Aplicação web que mostra o tempo atual e a previsão diária de uma cidade.
 
-## Getting Started
+## Funcionalidades
 
-1. Instale dependências:
-   ```powershell
-   cd d:\ProjetosReact\clima
-   npm install
-   ```
-2. Rode em desenvolvimento:
-   ```powershell
-   npm run dev
-   ```
+- Busca por nome da cidade
+- Temperatura máxima, mínima e chuva por dia
+- Fundo animado e tela de carregamento
 
-Abra `http://localhost:3000`.
+## Tecnologias
 
-## Deploy no GitHub Pages (export estático)
+Next.js (exportação estática), React e [Open-Meteo](https://open-meteo.com)
 
-Este projeto foi preparado para export estático com `next export`.
+## Como rodar
 
-1. Instale `gh-pages` como devDependency:
-   ```powershell
-   npm install --save-dev gh-pages
-   ```
-
-2. Rode o deploy (script já adicionado):
-   ```powershell
-   npm run deploy
-   ```
-
-O script executa: `npm run build && npm run export && gh-pages -d out`.
-
-Observações:
-
-- `next export` gera site estático. Recursos SSR/ISR do Next não funcionarão no site exportado.
-- Se preferir suporte total do Next, use Vercel ou Netlify.
-
-Se quiser, posso adicionar um workflow do GitHub Actions para automatizar o deploy.
+```bash
+git clone https://github.com/2Kinput/clima1.git
+cd clima1
+npm install
+npm run dev
+```
